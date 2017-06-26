@@ -26,13 +26,15 @@ i   python2.7-minimal                - Minimal subset of the Python language (ve
 p   python2.7-minimal:i386           - Minimal subset of the Python language (ver
 ```
 Here '~n' indicates name and '~d' indicates description. Other form of same command is:
-
+```Shell
 $ aptitude search '?name(python2.7) ?description(2.7)'
 
     ~i or ?installed(): Searching for a package in the list of installed packages only.
     ~U or ~Upgradable: Lists all the packages which are upgradable with their latest available versions.
     ~E or ?Essential(): Those packages either installed or available, which are essential.
+```
 
+```Shell
 $ aptitude versions '?Upgradable' | head -n 12
 Package apache2:
 ph  2.4.7-1ubuntu4                                trusty                    500 
@@ -44,6 +46,7 @@ p A 2.4.7-1ubuntu4                                trusty                    500
 p A 2.4.7-1ubuntu4.5                              trusty-security           500 
 i A 2.4.7-1ubuntu4.8                                                        100 
 p A 2.4.7-1ubuntu4.9                              trusty-updates            500 
+```
 
 Like a short list shown here of 3 packages with installed version (indicated with 'i') and their upgradable version present (indicated with 'p').
 2. Finding all packages that provide a particular service
